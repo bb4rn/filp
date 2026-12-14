@@ -4,8 +4,10 @@ A free, open-source PDF flipbook for the web, built on [PDF.js](https://github.c
 
 ## Install
 
+filp is installed from GitHub, not the npm registry:
+
 ```sh
-npm install filp
+npm install github:bb4rn/filp
 ```
 
 ## Usage
