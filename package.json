@@ -1,0 +1,36 @@
+{
+  "name": "filp",
+  "version": "0.1.0",
+  "description": "Free and open-source PDF flipbook viewer, built on PDF.js and StPageFlip.",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bb4rn/filp.git"
+  },
+  "keywords": [
+    "pdf",
+    "flipbook",
+    "page-flip",
+    "pdfjs",
+    "magazine",
+    "viewer",
+    "web-component"
+  ],
+  "sideEffects": [
+    "./src/element.js",
+    "*.css"
+  ],
+  "exports": {
+    ".": "./src/index.js",
+    "./element": "./src/element.js",
+    "./filp.css": "./src/filp.css"
+  },
+  "files": [
+    "src"
+  ],
+  "dependencies": {
+    "page-flip": "2.0.7",
+    "pdfjs-dist": "^6.5.438"
+  }
+}
