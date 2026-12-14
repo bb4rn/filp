@@ -2,6 +2,8 @@
 
 A free, open-source PDF flipbook for the web, built on [PDF.js](https://github.com/mozilla/pdf.js) and [StPageFlip](https://github.com/Nodlik/StPageFlip). Plain JavaScript, no build step.
 
+**[Live demo](https://bb4rn.github.io/filp/demo/)**
+
 ## Install
 
 filp is installed from GitHub, not the npm registry:
