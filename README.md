@@ -4,6 +4,27 @@ A free, open-source PDF flipbook for the web, built on [PDF.js](https://github.c
 
 **[Live demo](https://bb4rn.github.io/filp/demo/)**
 
+## Quick start
+
+Paste this into any page. No install or build step; everything loads from jsDelivr.
+
+```html
+<script type="importmap">
+  {
+    "imports": {
+      "pdfjs-dist": "https://cdn.jsdelivr.net/npm/pdfjs-dist@6.5.438/build/pdf.mjs",
+      "page-flip/": "https://cdn.jsdelivr.net/npm/page-flip@2.0.7/"
+    }
+  }
+</script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/bb4rn/filp@main/src/filp.css" />
+<script type="module" src="https://cdn.jsdelivr.net/gh/bb4rn/filp@main/src/element.js"></script>
+
+<pdf-flipbook src="brochure.pdf" pdfjs-url="https://cdn.jsdelivr.net/npm/pdfjs-dist@6.5.438/"></pdf-flipbook>
+```
+
+`@main` follows the latest code on `main`. The PDF must come from the same site, or from a server that allows cross-origin requests.
+
 ## Install
 
 filp is installed from GitHub, not the npm registry:
